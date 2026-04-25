@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #f9fafb;
+  color: #111827;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 16px;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 96px 16px;
+  background: linear-gradient(135deg, #4F46E5, #6366F1);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  margin-bottom: 24px;
+}
+
+.hero button {
+  padding: 12px 24px;
+  background: #F59E0B;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* SECTION */
+.section {
+  padding: 80px 0;
+}
+
+.dark {
+  background: #1F2937;
+  color: white;
+}
+
+.light {
+  background: white;
+}
+
+/* FLEX */
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.left, .right {
+  flex: 1;
+}
+
+img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* FEATURES */
+.features {
+  padding: 64px 0;
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+}
+
+.feature-box {
+  width: 160px;
+  text-align: center;
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.feature-box img {
+  height: 80px;
+  margin-bottom: 12px;
+}
+
+/* PRODUCTS */
+.products {
+  text-align: center;
+  padding: 80px 0;
+}
+
+.products h2 {
+  margin-bottom: 32px;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.product {
+  width: 240px;
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.product img {
+  height: 200px;
+  margin-bottom: 12px;
+}
+
+/* CONTACT */
+.contact {
+  text-align: center;
+  padding: 80px 0;
+}
+
+.contact h2 {
+  margin-bottom: 24px;
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  max-width: 500px;
+  margin: 8px auto;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  display: block;
+}
+
+.contact button {
+  margin-top: 16px;
+  padding: 12px 24px;
+  background: #4F46E5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+/* FOOTER */
+footer {
+  background: #1F2937;
+  color: white;
+  text-align: center;
+  padding: 24px;
+  margin-top: 40px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .flex {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .features {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .product-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}
